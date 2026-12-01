@@ -1,3 +1,11 @@
+## 1.2 (2026-12)
+
+- Loading states: before a module's first sample, its dropdown shows the panel's shape in skeleton form under a soft shimmer, with the module title, and the values fade in over it. Modules a Mac lacks still say "Not supported on this Mac".
+- Network: the latency rows and the public IP lookup show skeleton slots while they wait for an answer.
+- Cleaner: a gliding loader bar while scanning, and skeleton rows while it measures categories and findings, lists apps and their leftovers, reads login items and actions, or writes advice.
+- Reduce Motion keeps the skeletons and the loader still.
+- Bubbles: the rounded background behind menu bar items can be switched on or off from any item's right-click menu (Bubbles, with a checkmark), from a checkbox next to the menu bar preview in Settings, or in Settings > General. It applies to every item at once.
+
 ## 1.1 (2026-11)
 
 - Release builds: hardened runtime, Developer ID signing and notarization in `build.sh`, a Homebrew cask, and a distribution guide (docs/distribution.md).
