@@ -1,3 +1,7 @@
+## 1.3.1 (2026-12)
+
+- Signed with Developer ID and notarized by Apple. macOS opens the app without the Open Anyway step, and the Location prompt for the Wi-Fi name no longer comes back after each update: ad hoc builds changed identity with every version, so macOS forgot the answer. Expect the prompt once more after installing 1.3.1.
+
 ## 1.3 (2026-12)
 
 - Battery health in the battery panel: beside the charge ring, health (full charge against design capacity) and cycles against the rated count, each with a bar, and the full charge in mAh ("7,929 / 8,579 mAh"). The tile header shows the condition: Normal, or Service recommended below 80 % or when the battery reports a permanent failure. The normal and airy panels show the same in their Health card. The cycle count moved from the tile header to the health column.

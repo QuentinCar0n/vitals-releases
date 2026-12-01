@@ -14,11 +14,7 @@ Requires macOS 15 or later. Universal binary, tested on Apple silicon only.
 
 1. Download `Vitals-<version>.zip` and unzip it.
 2. Move `Vitals.app` to Applications.
-3. The app is ad-hoc signed, not notarized. On first launch, go to System Settings > Privacy & Security and click Open Anyway, or run:
-
-   ```
-   xattr -dr com.apple.quarantine /Applications/Vitals.app
-   ```
+3. Open it. From 1.3.1 on, the app is signed with Developer ID and notarized by Apple, so it opens like any other app. Versions 1.1 to 1.3 were ad hoc signed and need System Settings > Privacy & Security > Open Anyway on first launch.
 
 The Cleaner reads more folders with Full Disk Access (System Settings > Privacy & Security > Full Disk Access). Without it, protected folders are skipped and shown as such.
 
