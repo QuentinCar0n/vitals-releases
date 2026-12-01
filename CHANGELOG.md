@@ -1,3 +1,7 @@
+## 1.3 (2026-12)
+
+- Battery health in the battery panel: beside the charge ring, health (full charge against design capacity) and cycles against the rated count, each with a bar, and the full charge in mAh ("7,929 / 8,579 mAh"). The tile header shows the condition: Normal, or Service recommended below 80 % or when the battery reports a permanent failure. The normal and airy panels show the same in their Health card. The cycle count moved from the tile header to the health column.
+
 ## 1.2 (2026-12)
 
 - Loading states: before a module's first sample, its dropdown shows the panel's shape in skeleton form under a soft shimmer, with the module title, and the values fade in over it. Modules a Mac lacks still say "Not supported on this Mac".
